@@ -16,6 +16,14 @@ Saeed Hadadan、Benedikt Bitterli、Tizian Zeltner、Jan Novák、Fabrice Rousse
 
 给现有 3D 资产增加磨损、锈蚀、积灰和涂层细节。默认用 **ImageGen** 编辑多视图渲染，再用 **Mitsuba 3 的可微路径追踪**反求基础色、粗糙度和切线空间法线，导出带材质的 GLB。
 
+### 建筑示例 · 富尔达地区的战后街屋
+
+![三层街屋的原始渲染、生成目标、重建和换光](docs/fulda-overview.png)
+
+一栋带橱窗的原创小城街屋，以暖色抹灰、砂岩勒脚和红棕瓦屋顶做材质增强。[设计参考与复现](examples/fulda.md)
+
+### 道具示例 · 磨损珐琅接线盒
+
 ![接线盒的原始渲染、ImageGen 目标、PBR 重建和换光对比](docs/enamel-overview.png)
 
 图中的接线盒为本项目制作。九视角均来自同一网格，目标由 ImageGen 编辑，重建和换光图由 Mitsuba 渲染。生成的细节可以通过项目结果里的贴图单独编辑。[示例设置与复现](examples/enamel.md)

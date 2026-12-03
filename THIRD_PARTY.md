@@ -20,3 +20,4 @@
 - 模型权重由运行环境从 Hugging Face 获取。各模型卡及上游许可适用于相应权重。Stable Diffusion 1.5 使用 CreativeML Open RAIL-M，Tile 和 NormalBAE ControlNet 的模型卡标为 OpenRAIL。 [Stable Diffusion 1.5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) · [Tile](https://huggingface.co/ControlNet-1-1-preview/control_v11f1e_sd15_tile) · [NormalBAE](https://huggingface.co/lllyasviel/control_v11p_sd15_normalbae)
 - 棚拍环境示例使用 Sergej Majboroda 为 Poly Haven 创作的 Studio Small 09 HDRI，许可为 CC0 1.0。 [资源页](https://polyhaven.com/a/studio_small_09) · [Poly Haven 许可](https://polyhaven.com/license)
 - 接线盒网格由本项目创建。公开对照图包含 ImageGen 对接线盒视图的编辑、以及本项目从导出贴图得到的重建和换光。OpenAI 生成内容适用相应服务条款以及输入素材的权利。 [OpenAI 使用条款](https://openai.com/policies/terms-of-use/)
+- 富尔达风格街屋的网格由本项目创建。市政资料用于核对地区街屋特征与战后背景，公开图使用本项目的渲染和 ImageGen 编辑。 [设计参考与复现](examples/fulda.md)
