@@ -1,5 +1,19 @@
 # Generative PBR Detail
 
+## 研究来源与论文作者
+
+本项目基于以下论文独立实现。多视图生成式材质增强方法及其研究贡献归于论文作者。
+
+**Generative Detail Enhancement for Physically Based Materials**
+
+Saeed Hadadan、Benedikt Bitterli、Tizian Zeltner、Jan Novák、Fabrice Rousselle、Jacob Munkberg、Jon Hasselgren、Bartlomiej Wronski、Matthias Zwicker
+
+*ACM SIGGRAPH 2025 Conference Papers*
+
+如果在研究或创作中使用这套方法，请引用原论文。 [论文](https://arxiv.org/abs/2502.13994) · [ACM 出版页](https://doi.org/10.1145/3721238.3730751) · [作者项目页](https://generative-detail.github.io/) · [引用信息](CITATION.cff)
+
+## 本项目
+
 给现有 3D 资产增加磨损、锈蚀、积灰和涂层细节。默认用 **ImageGen** 编辑多视图渲染，再用 **Mitsuba 3 的可微路径追踪**反求基础色、粗糙度和切线空间法线，导出带材质的 GLB。
 
 ![接线盒的原始渲染、ImageGen 目标、PBR 重建和换光对比](docs/enamel-overview.png)
@@ -8,7 +22,7 @@
 
 ## 方法
 
-论文从已有几何、UV 和材质渲染多视图，用扩散模型编辑，再用可微渲染把细节反求到材质。为减少各视图之间的细节漂移，作者将共享噪声从 UV 投影到各视图，并在扩散模型自注意力里提高几何对应点的权重。[论文](https://arxiv.org/abs/2502.13994) · [项目页](https://generative-detail.github.io/)
+论文从已有几何、UV 和材质渲染多视图，用扩散模型编辑，再用可微渲染把细节反求到材质。为减少各视图之间的细节漂移，作者将共享噪声从 UV 投影到各视图，并在扩散模型自注意力里提高几何对应点的权重。
 
 本项目在默认 ImageGen 路径中用同一组相机生成条件图，对输出做轮廓和画幅检查，并用几何遮挡、轮廓遮罩和掠射角权重拟合到同一 UV 图集。ImageGen 的内部噪声与注意力由服务管理。显式选择 `--generator local` 时，SD 1.5 路径启用 UV 共享噪声、跨视图自注意力偏置及双 ControlNet。两条路径共用 Mitsuba 3 的 Path Replay Backpropagation 反求，默认前向与反向各采样 128 spp，最多三次光线反弹。
 
