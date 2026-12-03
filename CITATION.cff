@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the software and the paper listed in its references."
+title: "Generative PBR Detail"
+type: software
+authors:
+  - name: "Generative PBR Detail contributors"
+license: MIT
+references:
+  - type: conference-paper
+    title: "Generative Detail Enhancement for Physically Based Materials"
+    authors:
+      - given-names: Saeed
+        family-names: Hadadan
+      - given-names: Benedikt
+        family-names: Bitterli
+      - given-names: Tizian
+        family-names: Zeltner
+      - given-names: Jan
+        family-names: Novák
+      - given-names: Fabrice
+        family-names: Rousselle
+      - given-names: Jacob
+        family-names: Munkberg
+      - given-names: Jon
+        family-names: Hasselgren
+      - given-names: Bartlomiej
+        family-names: Wronski
+      - given-names: Matthias
+        family-names: Zwicker
+    collection-title: "SIGGRAPH Conference Papers '25"
+    year: 2025
+    doi: 10.1145/3721238.3730751
+    url: https://arxiv.org/abs/2502.13994

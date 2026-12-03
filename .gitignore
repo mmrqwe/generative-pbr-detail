@@ -1,0 +1,14 @@
+.models/
+.venv/
+__pycache__/
+results/
+inputs/
+.env
+.env.*
+*.key
+*.pem
+*.safetensors
+*.ckpt
+*.exr
+*.hdr
+*.glb
